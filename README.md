@@ -4,8 +4,8 @@
 
 **HackXpress 2026 · Theme: WebXpress** · Organised by Tech Club, Rathinam Deemed to be University – Sunstone
 
-🔗 **Live demo:** `https://<your-github-username>.github.io/careconnect/`
-📦 **Repository:** `https://github.com/<your-github-username>/careconnect`
+🔗 **Live demo:** `https://<your-github-rachanaviswanthan-svg>.github.io/careconnect/`
+📦 **Repository:** `https://github.com/<your-github-rachanaviswanthan-svg>/careconnect`
 
 ---
 
@@ -77,14 +77,14 @@ Use **Settings → Reset** to restore the sample data.
 - Admin dashboard for NGOs
 
 ## 👥 Team
-| Name | Role |
-|---|---|
-| _Member 1_ | _e.g. Team lead / Presentation_ |
-| _Member 2_ | _e.g. Frontend_ |
-| _Member 3_ | _e.g. JavaScript logic_ |
-| _Member 4_ | _e.g. UI/UX design_ |
-| _Member 5_ | _e.g. Testing_ |
-| _Member 6_ | _e.g. Documentation & deployment_ |
+| Name | 
+|---|
+| Vijayaragavi J | 
+| Subaharini S | 
+| Rachana V | 
+| Vanaja T | 
+| Raghavi K | 
+| Poojasri S | 
 
 ---
 *Built in 12 hours for HackXpress 2026.*
